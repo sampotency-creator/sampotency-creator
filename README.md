@@ -107,7 +107,7 @@ Data structures and algorithms, object-oriented design, and retrieval basics are
 - Sorts the work queue by priority so the desk knows what to pick up next
 - Runs an SLA queue that surfaces overdue and due-soon tickets with health metrics
 - Records an event history, with an atomicity test that keeps state consistent
-- Includes a knowledge lab quiz for first-line troubleshooting
+- Includes a knowledge lab quiz
 
 **SLA rules in the implementation**
 
@@ -134,7 +134,7 @@ Data structures and algorithms, object-oriented design, and retrieval basics are
 - `campusflow/sla.py` and `campusflow/history.py` compute due times and keep an auditable event trail
 - `campusflow/duplicates.py` compares new tickets against open ones before saving
 - `campusflow/knowledge_lab.py` powers the troubleshooting quiz
-- Ten test modules cover workflow, SLA, SLA queue, history, duplicates, CLI input, event atomicity and the knowledge lab
+- Eight populated test modules cover workflow, SLA, SLA queue, history, CLI input, event atomicity, tickets and the knowledge lab
 - Standard library only for the main tests, so it runs on a clean Python 3.12 install
 
 </details>
