@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="40" viewBox="0 0 760 40" role="img" aria-labelledby="tickerTitle">
+  <title id="tickerTitle">AI Engineer, Python Developer, Software Engineer</title>
+  <defs>
+    <linearGradient id="edgeFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.07" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.93" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edgeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="760" height="40">
+      <rect x="0" y="0" width="760" height="40" fill="url(#edgeFade)"/>
+    </mask>
+  </defs>
+  <g mask="url(#edgeMask)">
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace"
+       font-size="20" font-weight="500" fill="#3B82F6" xml:space="preserve">
+      <animateTransform attributeName="transform" attributeType="XML" type="translate"
+        from="0 0" to="-740 0" dur="17s" repeatCount="indefinite" calcMode="linear"/>
+      <text x="0" y="27" textLength="740" lengthAdjust="spacing">AI ENGINEER &#183; PYTHON DEVELOPER &#183; SOFTWARE ENGINEER &#183;&#160;</text>
+      <text x="740" y="27" textLength="740" lengthAdjust="spacing">AI ENGINEER &#183; PYTHON DEVELOPER &#183; SOFTWARE ENGINEER &#183;&#160;</text>
+    </g>
+  </g>
+</svg>

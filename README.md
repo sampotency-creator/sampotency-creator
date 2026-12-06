@@ -10,12 +10,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg">
-  <img src="assets/banner-light.jpg" alt="Sampotency Okoh, AI engineer in development and Python developer" width="100%">
+  <img src="assets/banner-light.jpg" alt="Sampotency Okoh, AI engineer and Python developer" width="100%">
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=3B82F6&center=true&vCenter=true&width=760&lines=Building+small+Python+systems+that+solve+real+problems%3BLearning+AI+engineering+one+project+at+a+time" alt="Building small Python systems that solve real problems. Learning AI engineering one project at a time." width="760">
+<img src="assets/ticker.svg" alt="AI Engineer, Python Developer, Software Engineer" width="760">
 
-**AI Engineer in Development · Python Developer**
+**AI Engineer · Python Developer**
 
 Emerging AI engineer and Python developer based in Nigeria. I learn by building:
 every concept I study becomes a working program, committed with the reasoning behind it.
